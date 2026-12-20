@@ -1,5 +1,5 @@
 <!--
-  Edit the Pinned Projects section: replace repo-1 ... repo-4 with your real repository names.
+  To add more repos, copy a card in the Repositories section and change BOTH the link and repo=NAME in the image URL.
   utcOffset=7 means WIB (UTC+7). Use 8 for WITA, 9 for WIT.
   To count private commits: GitHub > Profile > Contribution settings > enable "Private contributions".
 -->
@@ -40,11 +40,8 @@
 
 <div align="center">
 
-<a href="https://github.com/mahe62/mQR-mobile"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mahe62&repo=repo-1&theme=tokyonight&hide_border=true" width="49%" /></a>
-<a href="https://github.com/mahe62/m2fa-mobile2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mahe62&repo=repo-2&theme=tokyonight&hide_border=true" width="49%" /></a>
-
-<a href="https://github.com/mahe62/repo-3"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mahe62&repo=repo-3&theme=tokyonight&hide_border=true" width="49%" /></a>
-<a href="https://github.com/mahe62/repo-4"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mahe62&repo=repo-4&theme=tokyonight&hide_border=true" width="49%" /></a>
+<a href="https://github.com/mahe62/mQR-mobile"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mahe62&repo=mQR-mobile&theme=tokyonight&hide_border=true" width="49%" /></a>
+<a href="https://github.com/mahe62/m2fa-mobile2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mahe62&repo=m2fa-mobile2&theme=tokyonight&hide_border=true" width="49%" /></a>
 
 <br/>
 
