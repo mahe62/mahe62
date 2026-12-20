@@ -1,12 +1,12 @@
 <!--
-  Edit bagian Pinned Projects: ganti repo-1 ... repo-4 dengan nama repo asli kamu.
-  utcOffset=7 = WIB (WITA = 8, WIT = 9).
-  Agar commit private ikut terhitung: GitHub > Profile > Contribution settings > centang "Private contributions".
+  Edit the Pinned Projects section: replace repo-1 ... repo-4 with your real repository names.
+  utcOffset=7 means WIB (UTC+7). Use 8 for WITA, 9 for WIT.
+  To count private commits: GitHub > Profile > Contribution settings > enable "Private contributions".
 -->
 
 <div align="center">
 
-# 📡 mahe62 · Monitoring Dashboard
+# Hi, I'm Rizqi Mahendra 👋
 
 <img src="https://img.shields.io/github/followers/mahe62?label=Followers&style=flat-square&color=6366f1" />
 <img src="https://img.shields.io/github/stars/mahe62?label=Total+Stars&style=flat-square&color=6366f1" />
@@ -24,11 +24,11 @@
 
 </div>
 
-## 📈 Activity (31 hari terakhir)
+## 📈 Activity (Last 31 Days)
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=mahe62&theme=tokyo-night&hide_border=true&area=true&days=31&bg_color=0f172a&color=818cf8&line=6366f1&point=ffffff" width="100%" />
 
-## ⏱️ Pola Kerja
+## ⏱️ Work Patterns
 
 <div align="center">
 
