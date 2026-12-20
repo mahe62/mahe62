@@ -24,9 +24,13 @@
 
 </div>
 
-## 📈 Activity (Last 31 Days)
+## 📈 Contributions (Last 12 Months)
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mahe62&theme=tokyo-night&hide_border=true&area=true&days=31&bg_color=0f172a&color=818cf8&line=6366f1&point=ffffff" width="100%" />
+<div align="center">
+
+<img src="https://ghchart.rshah.org/6366f1/mahe62" alt="mahe62 contribution chart" width="100%" />
+
+</div>
 
 ## ⏱️ Work Patterns
 
@@ -40,7 +44,7 @@
 
 </div>
 
-## 📌 Pinned Projects
+## 📂 Repositories
 
 <div align="center">
 
@@ -49,5 +53,9 @@
 
 <a href="https://github.com/mahe62/repo-3"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mahe62&repo=repo-3&theme=tokyonight&hide_border=true" width="49%" /></a>
 <a href="https://github.com/mahe62/repo-4"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mahe62&repo=repo-4&theme=tokyonight&hide_border=true" width="49%" /></a>
+
+<br/>
+
+<a href="https://github.com/mahe62?tab=repositories"><img src="https://img.shields.io/badge/View_all_repositories-6366f1?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </div>
