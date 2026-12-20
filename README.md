@@ -24,15 +24,6 @@
 
 </div>
 
-## 🏅 Contribution Stats
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mahe62&theme=tokyonight" alt="mahe62 GitHub stats" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahe62&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="mahe62 top languages" width="49%" />
-
-</div>
-
 ## ⏱️ Work Patterns
 
 <div align="center">
