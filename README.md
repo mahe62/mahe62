@@ -24,11 +24,11 @@
 
 </div>
 
-## 📈 Contributions (Last 12 Months)
+## 🏆 Achievements
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/6366f1/mahe62" alt="mahe62 contribution chart" width="100%" />
+<img src="https://github-profile-trophy.vercel.app/?username=mahe62&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10" alt="mahe62 GitHub trophies" />
 
 </div>
 
