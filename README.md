@@ -41,7 +41,7 @@
 <div align="center">
 
 <a href="https://github.com/mahe62/mQR-mobile"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mahe62&repo=mQR-mobile&theme=tokyonight&hide_border=true" width="49%" /></a>
-<a href="https://github.com/mahe62/m2fa-mobile2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mahe62&repo=m2fa-mobile2&theme=tokyonight&hide_border=true" width="49%" /></a>
+<a href="https://github.com/mahe62/m2fa-mobile"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mahe62&repo=m2fa-mobile&theme=tokyonight&hide_border=true" width="49%" /></a>
 
 <br/>
 
