@@ -40,7 +40,7 @@
 
 <div align="center">
 
-<a href="https://github.com/mahe62/repo-1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mahe62&repo=repo-1&theme=tokyonight&hide_border=true" width="49%" /></a>
+<a href="https://github.com/mahe62/mQR-mobile"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mahe62&repo=repo-1&theme=tokyonight&hide_border=true" width="49%" /></a>
 <a href="https://github.com/mahe62/repo-2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mahe62&repo=repo-2&theme=tokyonight&hide_border=true" width="49%" /></a>
 
 <a href="https://github.com/mahe62/repo-3"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mahe62&repo=repo-3&theme=tokyonight&hide_border=true" width="49%" /></a>
